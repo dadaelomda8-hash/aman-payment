@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أمان - دفع القسط</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: 'Cairo', sans-serif;
+            background-color: #00acc1;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .app-container {
+            width: 100%;
+            max-width: 480px;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background-color: #00acc1;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+        .lang { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+        .logo { font-size: 24px; font-weight: 900; text-align: center; line-height: 0.8; }
+        .logo small { font-size: 10px; font-weight: normal; }
+        
+        .main-card {
+            background: linear-gradient(180deg, #00acc1 0%, #007c91 100%);
+            margin: 20px;
+            padding: 40px 20px;
+            border-radius: 25px;
+            text-align: center;
+            color: white;
+        }
+        .main-card h1 { font-size: 24px; margin-bottom: 10px; }
+        .main-card p { font-size: 13px; margin-bottom: 25px; opacity: 0.9; }
+
+        .selector {
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 50px;
+            display: flex;
+            margin: 0 auto 25px;
+            width: 90%;
+            overflow: hidden;
+        }
+        .option { flex: 1; padding: 10px; cursor: pointer; }
+        .option.active { background: rgba(255,255,255,0.2); font-weight: bold; }
+
+        .white-box {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .data-row:last-child { border-bottom: none; }
+        .label { color: #888; font-size: 14px; }
+        .value { font-weight: 700; color: #000; }
+
+        .btn {
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.3);
+            color: white;
+            padding: 12px 50px;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="lang">
+                <img src="https://flagcdn.com/w20/gb.png" width="20"> English
+            </div>
+            <div class="logo">أمان<br><small>قسط وإنجز</small></div>
+        </header>
+
+        <div class="main-card">
+            <h1>ادفع قسطك اونلاين</h1>
+            <p>ادفع قسطك الان باستخدام كارت الفيزا او الماستر كارد</p>
+
+            <div class="selector">
+                <div class="option active">فيزا</div>
+                <div class="option">ماستر كارد</div>
+            </div>
+
+            <div class="white-box">
+                <div class="data-row">
+                    <span class="label">القيمة المستحقة</span>
+                    <span class="value">3140.47</span>
+                </div>
+                <div class="data-row">
+                    <span class="label">تاريخ الدفع</span>
+                    <span class="value">2/2025</span>
+                </div>
+            </div>
+
+            <div class="btn">ادفع الان</div>
+        </div>
+    </div>
+</body>
+</html>
